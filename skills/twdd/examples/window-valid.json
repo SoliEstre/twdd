@@ -1,0 +1,81 @@
+{
+  "manifest_version": "0.1-draft",
+  "window_id": "window-2026-08-08-example",
+  "status": "planned",
+  "objective": "Determine whether the read-only integration preserves decision evidence for the planned window",
+  "availability": {
+    "opens_at": "2026-08-08T09:00:00+09:00",
+    "closes_at": "2026-08-08T17:00:00+09:00",
+    "expected_duration_minutes": 480
+  },
+  "stopping_rule": {
+    "stop_starting_new_scenarios_at": "2026-08-08T16:30:00+09:00",
+    "shutdown_buffer_minutes": 30,
+    "completion_condition": "Every scenario has a terminal outcome and evidence is flushed"
+  },
+  "hard_boundary_review": {
+    "decision": "not-applicable",
+    "decided_by": "Project lead",
+    "decided_at": "2026-08-07T16:00:00+09:00",
+    "evidence_paths": ["evidence/preflight/read-only-boundary.md"]
+  },
+  "scenarios": [
+    {
+      "id": "read-only-scenario",
+      "order": 1,
+      "max_duration_minutes": 60,
+      "preconditions": ["External writes disabled"],
+      "expected_observations": ["Correlated input and output"],
+      "dependencies": [],
+      "independence_boundary": "Read-only adapter instance",
+      "reset_proof": "Adapter health check returns to the recorded baseline"
+    }
+  ],
+  "abort_invariants": ["No external write is permitted"],
+  "error_policy": {
+    "unclassified": "abort",
+    "abort": ["Unknown adapter state"],
+    "isolate": ["One read-only scenario loses its fixture"],
+    "degrade": ["Optional dashboard unavailable"],
+    "continue": ["Expected cosmetic label missing"]
+  },
+  "side_effect_budgets": [
+    {
+      "name": "external_writes",
+      "limit": 0,
+      "unit": "writes",
+      "enforcement_point": "Read-only adapter",
+      "on_exhaustion": "abort"
+    }
+  ],
+  "observability": {
+    "correlation_id": "required",
+    "clock": "monotonic_and_wall",
+    "logs": ["scenario events"],
+    "metrics": ["outcomes and evidence capacity"],
+    "traces": ["adapter trace"],
+    "capacity_check": "required"
+  },
+  "recovery": {
+    "checkpoints": ["adapter reset"],
+    "health_checks": ["read-only health"],
+    "kill_switch": {
+      "owner": "On-site project lead",
+      "mechanism": "Independent adapter disconnect",
+      "last_rehearsed_at": "2026-08-07T17:00:00+09:00",
+      "independent_of_agent": true
+    }
+  },
+  "evidence_paths": ["evidence/window-2026-08-08-example/"],
+  "replay": {
+    "target": "fixture",
+    "redaction_policy": "Remove external identifiers"
+  },
+  "decision_owner": "Project lead",
+  "arm_decision": {
+    "decision": "pending",
+    "decided_by": "Project lead",
+    "decided_at": null,
+    "evidence_paths": []
+  }
+}

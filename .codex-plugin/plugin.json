@@ -1,0 +1,29 @@
+{
+  "name": "twdd",
+  "version": "0.1.0-draft",
+  "description": "Prepare scarce real-world test windows with hard abort boundaries, contained recovery, replayable evidence, and batched repair.",
+  "author": {
+    "name": "SoliEstre",
+    "url": "https://github.com/SoliEstre"
+  },
+  "homepage": "https://soliestre.github.io/twdd/",
+  "repository": "https://github.com/SoliEstre/twdd",
+  "license": "MIT",
+  "keywords": ["twdd", "test-window-driven-development", "agent-skill", "software-testing"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Test-Window-Driven Development",
+    "shortDescription": "Make scarce test windows yield replayable evidence.",
+    "longDescription": "Plan scarce validation windows with preflight checks, hard abort boundaries, bounded side effects, explicit error responses, correlated evidence, replay conversion, and batched repair.",
+    "developerName": "SoliEstre",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive"],
+    "websiteURL": "https://soliestre.github.io/twdd/",
+    "defaultPrompt": [
+      "Use TWDD to prepare this scarce test window.",
+      "Classify these faults as abort, isolate, degrade, or continue.",
+      "Turn this live failure into replayable evidence."
+    ],
+    "brandColor": "#F3C94A"
+  }
+}

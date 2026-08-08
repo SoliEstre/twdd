@@ -1,0 +1,69 @@
+{
+  "project": {
+    "name": "Test-Window-Driven Development",
+    "short_name": "TWDD",
+    "repository": "https://github.com/SoliEstre/twdd",
+    "site": "https://soliestre.github.io/twdd/",
+    "status": "research-draft",
+    "spec_version": "0.1.0-draft",
+    "last_updated": "2026-08-08",
+    "license": "MIT"
+  },
+  "audience_surfaces": {
+    "human_english": "README.md",
+    "human_korean": "README.ko.md",
+    "plain_documentation": "docs/README.md",
+    "expert_ai_specification": "ai/twdd-spec.md",
+    "compact_ai_index": "llms.txt",
+    "expanded_ai_context": "llms-full.txt"
+  },
+  "objective": "maximize safe, decision-relevant, replayable evidence per scarce test window",
+  "lifecycle": [
+    "frame_the_window",
+    "preflight",
+    "arm_guardrails",
+    "run",
+    "contain_or_degrade",
+    "harvest_evidence",
+    "replay",
+    "batch_repair",
+    "revalidate"
+  ],
+  "error_responses": ["Abort", "Isolate", "Degrade", "Continue"],
+  "default_error_response": "Abort",
+  "normative_invariants": [
+    "safety_before_completion",
+    "default_abort",
+    "preclassification",
+    "bounded_effects",
+    "independent_stop",
+    "visible_recovery",
+    "no_silent_pass",
+    "evidence_continuity",
+    "scenario_hygiene",
+    "replay_honesty",
+    "human_authority",
+    "evidence_limited_claims"
+  ],
+  "related_methods": {
+    "IDD": "product meaning discovery through isolated implementation probes",
+    "TDD_and_contract_first": "encoding and checking agreed behavior",
+    "TWDD": "guarded evidence acquisition in scarce real validation windows"
+  },
+  "agent_distribution": {
+    "skill": "skills/twdd/SKILL.md",
+    "version": "0.1.0-draft",
+    "codex_manifest": ".codex-plugin/plugin.json",
+    "claude_code_manifest": ".claude-plugin/plugin.json",
+    "claude_code_marketplace": ".claude-plugin/marketplace.json",
+    "gemini_cli_manifest": "gemini-extension.json"
+  },
+  "not_available": [
+    "released_cli",
+    "stable_schema",
+    "controlled_pilot_evidence",
+    "validated_production_workflow",
+    "verified_comparative_benefit",
+    "controlled_skill_effectiveness_evidence"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "twdd",
+  "version": "0.1.0-draft",
+  "description": "Test-Window-Driven Development skill for scarce validation windows, hard abort boundaries, replayable evidence, and batched repair.",
+  "author": {
+    "name": "SoliEstre",
+    "url": "https://github.com/SoliEstre"
+  },
+  "homepage": "https://soliestre.github.io/twdd/",
+  "repository": "https://github.com/SoliEstre/twdd",
+  "license": "MIT",
+  "keywords": ["twdd", "test-window-driven-development", "agent-skill"],
+  "skills": "./skills/"
+}

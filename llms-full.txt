@@ -1,0 +1,106 @@
+# TWDD expanded context
+
+Project: Test-Window-Driven Development
+Status: research draft
+Version: 0.1.0-draft
+Canonical repository: https://github.com/SoliEstre/twdd
+Canonical site: https://soliestre.github.io/twdd/
+License: MIT for project-owned material
+
+## Definition
+
+TWDD is a proposed way to organize development when decision-relevant real-world tests are scarce, scheduled, slow, or expensive. Its objective is to maximize safe, decision-relevant, replayable evidence per scarce test window, subject to predeclared abort invariants, bounded side effects, observability continuity, recoverable state, and human authority.
+
+TWDD is not error suppression, test omission, or permission to continue across unsafe boundaries. It complements IDD, TDD, contract-first work, simulations, and domain governance.
+
+## Priority order
+
+1. Preserve abort invariants and side-effect budgets.
+2. Preserve trustworthy evidence and state attribution.
+3. Complete independent planned scenarios.
+4. Maximize useful findings per window.
+
+A lower priority cannot compensate for failure at a higher priority.
+
+## Lifecycle
+
+Frame the Window → Preflight → Arm Guardrails → Run → Contain / Degrade → Harvest Evidence → Replay → Batch Repair → Revalidate
+
+- Frame: declare one primary decision, time bounds, scenarios, observations, and stop criteria.
+- Preflight: run every cheap static, unit, contract, fixture, simulator, credential, clock, capacity, and recovery check.
+- Arm: confirm invariants, budgets, kill switch, checkpoints, response map, isolation, observability, and owners.
+- Run: correlate scenario, input, decision, output, response, time, state, and exception.
+- Contain/Degrade: apply only the approved response; uncertainty maps to abort.
+- Harvest: close each scenario as Pass, Fail, Degraded, Skipped, Inconclusive, or Aborted.
+- Replay: create fixtures, simulator inputs, or record/replay assets and state fidelity gaps.
+- Batch Repair: group findings by cause and boundary, then fix a small attributable set.
+- Revalidate: obtain offline evidence before spending another live window.
+
+## Error response policy
+
+- Abort: stop new effects when an invariant, budget, critical evidence path, known state, or high-impact boundary is violated or uncertain.
+- Isolate: quarantine a failed unit only when scoped state, effects, consumers, teardown, and remainder health are demonstrable.
+- Degrade: enter a named reduced mode only when the core observation remains meaningful and safe.
+- Continue: proceed only past an expected non-critical condition proven not to affect the primary decision or invariants.
+
+Conservatism ordering: Continue < Degrade < Isolate < Abort. A response may be raised during a run. Lowering it requires a new human decision outside the active window. Unclassified errors default to Abort. Recovery remains visible and does not create a clean pass.
+
+## Core invariants
+
+1. Safety before completion.
+2. Default abort for unknown or unclassified state.
+3. Preclassification of every automated non-abort response.
+4. Measurable and enforced side-effect budgets.
+5. Independent human emergency stop.
+6. Observable and attributable recovery.
+7. No silent pass after handled faults.
+8. Correlated and ordered evidence continuity.
+9. No scenario-state contamination without reset or proof.
+10. Explicit replay fidelity gaps.
+11. Human authority over risk and promotion.
+12. Claims limited to public evidence.
+
+## Minimum manifest semantics
+
+A planned window identifies: manifest version, window ID and status, one objective, opening and closing time, scenario preconditions and independence boundaries, abort invariants, error-policy lists, side-effect budgets, correlation and clock rules, logs/metrics/traces, capacity check, recovery checkpoints and health checks, kill-switch owner, evidence paths, replay target and redaction policy, and accountable human decision owner.
+
+The published YAML is provisional and not a compatibility contract.
+
+## Method composition
+
+- IDD addresses uncertainty about product meaning with an isolated implementation probe and a human decision.
+- TDD and contract-first encode and check agreed behavior.
+- TWDD addresses scarcity of meaningful real validation with a guarded window, evidence bundle, and replay conversion.
+
+Possible composition: IDD discovery → human-approved behavior → TDD/contract encoding → TWDD real-window validation → replay-derived regression expansion → independent delivery gates.
+
+Window completion is not authority to promote a probe or override a failed contract.
+
+## Failure taxonomy
+
+UnsafeContinuation; SilentPass; ClassificationDrift; BudgetBlindness; ScenarioContamination; EvidenceGap; ReplayOverclaim; WindowThrash; TelemetryCollapse; NoveltyOverclaim.
+
+## Pilot metrics
+
+First-Window Objective Coverage; Window Completion Rate; Evidence Capture Completeness; Replay Conversion Rate; Live Retest Avoidance; Wasted Window Count; Unsafe Continuation Count; Findings per Window.
+
+Unsafe Continuation Count has a target of zero and cannot be offset by other metrics. Comparative pilots need a predeclared baseline, task class, horizon, stopping rule, side-effect limits, missing-data policy, negative metrics, and independent review.
+
+## Evidence and status limits
+
+TWDD draws on test-window salvage, design of experiments, combinatorial testing, test prioritization, resilience patterns, event sourcing, system record/replay, observability, fault-injection stop conditions, and high-impact operational controls. Those antecedents do not validate TWDD as a whole.
+
+A 0.1.0-draft agent skill and Codex, Claude Code, and Gemini CLI manifests exist. No standalone CLI, stable schema, controlled pilot evidence, validated production workflow, controlled skill-effectiveness evidence, or verified comparative benefit exists. The project does not claim historical uniqueness.
+
+## Canonical files
+
+- Human overview: README.md and README.ko.md
+- Documentation index: docs/README.md
+- Method: docs/method.md
+- Safety: docs/safety.md
+- Manifest: docs/manifest.md
+- Method relationship: docs/relationship.md
+- Research basis: docs/evidence.md
+- Status: docs/status.md
+- Expert specification: ai/twdd-spec.md
+- Machine index: ai/index.json

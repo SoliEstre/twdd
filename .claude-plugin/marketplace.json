@@ -1,0 +1,26 @@
+{
+  "name": "twdd",
+  "description": "Public TWDD methods and agent skills from SoliEstre.",
+  "owner": {
+    "name": "SoliEstre"
+  },
+  "plugins": [
+    {
+      "name": "twdd",
+      "displayName": "Test-Window-Driven Development",
+      "source": "./",
+      "description": "Prepare scarce validation windows to preserve safe, decision-relevant, replayable evidence.",
+      "version": "0.1.0-draft",
+      "author": {
+        "name": "SoliEstre",
+        "url": "https://github.com/SoliEstre"
+      },
+      "homepage": "https://soliestre.github.io/twdd/",
+      "repository": "https://github.com/SoliEstre/twdd",
+      "license": "MIT",
+      "category": "development",
+      "tags": ["methodology", "agent-skill", "software-testing"],
+      "strict": true
+    }
+  ]
+}

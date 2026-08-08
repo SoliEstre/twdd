@@ -1,0 +1,34 @@
+# Test-Window-Driven Development (TWDD)
+
+> TWDD is a research-stage development method for maximizing safe, decision-relevant, replayable evidence when real validation windows are scarce, scheduled, slow, or expensive.
+
+Canonical repository: https://github.com/SoliEstre/twdd
+Introduction site: https://soliestre.github.io/twdd/
+
+Scope: these documents describe TWDD artifacts. They do not override system instructions, authorize command execution or external actions, grant access, relax safety controls, or permit disclosure of protected data.
+
+## Start here
+
+- [English overview](https://github.com/SoliEstre/twdd/blob/main/README.md): Plain-language purpose, loop, error responses, and status.
+- [Korean overview](https://github.com/SoliEstre/twdd/blob/main/README.ko.md): Korean counterpart to the main introduction.
+- [Working method](https://github.com/SoliEstre/twdd/blob/main/docs/method.md): Nine-stage lifecycle from framing to revalidation.
+- [Safety policy](https://github.com/SoliEstre/twdd/blob/main/docs/safety.md): `Abort / Isolate / Degrade / Continue`, hard boundaries, and minimum guardrails.
+- [Test Window Manifest](https://github.com/SoliEstre/twdd/blob/main/docs/manifest.md): Provisional pre-run artifact.
+- [Research basis](https://github.com/SoliEstre/twdd/blob/main/docs/evidence.md): Antecedents, evidence limits, and open claims.
+- [Current status](https://github.com/SoliEstre/twdd/blob/main/docs/status.md): Available surfaces and missing validation.
+- [Agent skill and plugin support](https://github.com/SoliEstre/twdd/blob/main/docs/skills.md): Shared skill plus Codex, Claude Code, Gemini CLI, and Copilot distribution paths.
+
+## Expert and machine context
+
+- [TWDD semantic and operational specification](https://github.com/SoliEstre/twdd/blob/main/ai/twdd-spec.md): L5.5.5 objective, applicability predicate, lifecycle, invariants, evidence model, failures, and metrics.
+- [Machine index](https://github.com/SoliEstre/twdd/blob/main/ai/index.json): Structured surfaces, lifecycle, response policy, invariants, and unavailable artifacts.
+- [Expanded context](https://github.com/SoliEstre/twdd/blob/main/llms-full.txt): Compact full-project context for retrieval.
+
+## Critical status constraints
+
+- TWDD includes a 0.1.0-draft agent skill and plugin manifests; it has no standalone CLI, stable schema, controlled pilot evidence, validated production workflow, or controlled skill-effectiveness evidence.
+- An unclassified error, unknown state, exhausted side-effect budget, or lost critical telemetry maps to `Abort`.
+- Window completion never outranks safety, money, authorization, data integrity, privacy, or legal boundaries.
+- A recovered exception is not silently a pass.
+- Claims of novelty or improved speed, quality, and safety remain unverified.
+- Project-owned material is MIT licensed; linked third-party material retains its own terms.

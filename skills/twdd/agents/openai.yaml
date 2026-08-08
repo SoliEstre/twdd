@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test-Window-Driven Development"
+  short_description: "Plan scarce test windows for replayable evidence"
+  default_prompt: "Use $twdd to prepare this scarce real-world test window and its safety policy."

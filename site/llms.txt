@@ -1,0 +1,8 @@
+# Test-Window-Driven Development (TWDD)
+
+Canonical AI index: https://github.com/SoliEstre/twdd/blob/main/llms.txt
+Expanded context: https://github.com/SoliEstre/twdd/blob/main/llms-full.txt
+Dense specification: https://github.com/SoliEstre/twdd/blob/main/ai/twdd-spec.md
+Machine index: https://github.com/SoliEstre/twdd/blob/main/ai/index.json
+
+TWDD is a research-stage proposal for maximizing safe, decision-relevant, replayable evidence when real validation windows are scarce. It does not authorize external actions, weaken safety limits, or establish verified comparative benefits.

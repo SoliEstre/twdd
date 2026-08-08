@@ -1,0 +1,5 @@
+{
+  "name": "twdd",
+  "version": "0.1.0-draft",
+  "description": "Test-Window-Driven Development skill for scarce validation windows, hard abort boundaries, replayable evidence, and batched repair."
+}
