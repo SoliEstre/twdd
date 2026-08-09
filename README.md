@@ -53,6 +53,8 @@ An unclassified error is `Abort`. A recovered error is still a failed or degrade
 
 These methods can be composed. A team may discover behavior with IDD, contract it with tests, validate it through TWDD, and add every live finding to an offline regression suite.
 
+See the canonical [English TDD · IDD · TWDD comparison infographic](https://github.com/SoliEstre/idd/blob/main/assets/social/idd-twdd-tdd-comparison-x-en.png) or its [Korean edition](https://github.com/SoliEstre/idd/blob/main/assets/social/idd-twdd-tdd-comparison-x.png), maintained once in the public IDD repository.
+
 ## Use TWDD when
 
 - the real test depends on a schedule, scarce equipment, a partner, or an expensive long run;

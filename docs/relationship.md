@@ -21,4 +21,11 @@ IDD probe
 
 TWDD can also support a conventional project without IDD. It does not replace TDD when behavior is already clear, and it does not make uncertain product behavior correct merely because a live run completed.
 
+## Visual comparison
+
+The public IDD repository maintains the canonical social graphics so the same binary files are not duplicated across projects:
+
+- [English TDD · IDD · TWDD infographic](https://github.com/SoliEstre/idd/blob/main/assets/social/idd-twdd-tdd-comparison-x-en.png)
+- [Korean TDD · IDD · TWDD infographic](https://github.com/SoliEstre/idd/blob/main/assets/social/idd-twdd-tdd-comparison-x.png)
+
 [한국어](ko/relationship.md) · [IDD public project](https://github.com/SoliEstre/idd)

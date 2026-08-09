@@ -53,6 +53,8 @@ TWDD는 두 번째 유형을 위한 연구 단계 방법론입니다. 희소한 
 
 세 방법은 함께 쓸 수 있습니다. IDD로 동작을 발견하고, 테스트로 계약한 뒤, TWDD로 희소한 실환경 검증을 수행하고, 모든 발견을 오프라인 회귀 테스트에 추가할 수 있습니다.
 
+세 방법의 관계는 공개 IDD 저장소에서 기준 원본으로 관리하는 [한국어 TDD · IDD · TWDD 비교 인포그래픽](https://github.com/SoliEstre/idd/blob/main/assets/social/idd-twdd-tdd-comparison-x.png) 또는 [영문판](https://github.com/SoliEstre/idd/blob/main/assets/social/idd-twdd-tdd-comparison-x-en.png)에서 한눈에 볼 수 있습니다.
+
 ## TWDD를 고려할 때
 
 - 실제 테스트가 일정, 희소 장비, 파트너 또는 비싼 장기 실행에 의존합니다.

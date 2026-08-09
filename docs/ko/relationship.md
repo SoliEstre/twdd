@@ -21,4 +21,11 @@ IDD 탐침
 
 TWDD는 IDD가 없는 일반 프로젝트에도 적용할 수 있습니다. 동작이 이미 명확할 때 TDD를 대체하지 않으며, 실환경 실행이 완주됐다는 이유로 불확실한 제품 동작이 올바르게 되지도 않습니다.
 
+## 비교 인포그래픽
+
+두 프로젝트에 같은 바이너리 파일을 중복하지 않도록 공개 IDD 저장소가 소셜 이미지의 기준 원본을 관리합니다.
+
+- [한국어 TDD · IDD · TWDD 인포그래픽](https://github.com/SoliEstre/idd/blob/main/assets/social/idd-twdd-tdd-comparison-x.png)
+- [영문 TDD · IDD · TWDD 인포그래픽](https://github.com/SoliEstre/idd/blob/main/assets/social/idd-twdd-tdd-comparison-x-en.png)
+
 [English](../relationship.md) · [IDD 공개 프로젝트](https://github.com/SoliEstre/idd)
