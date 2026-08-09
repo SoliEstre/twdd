@@ -9,9 +9,9 @@
   [![라이선스: MIT](https://img.shields.io/badge/license-MIT-5AE0D0?style=flat-square&labelColor=121722)](LICENSE)
   [![에이전트 스킬: 0.1.0 초안](https://img.shields.io/badge/agent%20skill-0.1.0--draft-F3C94A?style=flat-square&labelColor=121722)](docs/ko/skills.md)
   [![검증](https://img.shields.io/github/actions/workflow/status/SoliEstre/twdd/validate.yml?branch=main&style=flat-square&label=validate)](https://github.com/SoliEstre/twdd/actions/workflows/validate.yml)
-  [![Pages](https://img.shields.io/github/actions/workflow/status/SoliEstre/twdd/pages.yml?branch=main&style=flat-square&label=pages)](https://soliestre.github.io/twdd/ko/)
+  [![Pages](https://img.shields.io/github/actions/workflow/status/SoliEstre/twdd/pages.yml?branch=main&style=flat-square&label=pages)](https://twdd.estre.so/ko/)
 
-  [소개 사이트](https://soliestre.github.io/twdd/ko/) · [English](README.md) · [방법](docs/ko/method.md) · [안전](docs/ko/safety.md) · [AI 사양](ai/twdd-spec.md)
+  [소개 사이트](https://twdd.estre.so/ko/) · [English](README.md) · [방법](docs/ko/method.md) · [안전](docs/ko/safety.md) · [AI 사양](ai/twdd-spec.md)
 </div>
 
 ## 문제

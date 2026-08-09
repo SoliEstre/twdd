@@ -9,9 +9,9 @@
   [![License: MIT](https://img.shields.io/badge/license-MIT-5AE0D0?style=flat-square&labelColor=121722)](LICENSE)
   [![Agent skill: 0.1.0 draft](https://img.shields.io/badge/agent%20skill-0.1.0--draft-F3C94A?style=flat-square&labelColor=121722)](docs/skills.md)
   [![Validate](https://img.shields.io/github/actions/workflow/status/SoliEstre/twdd/validate.yml?branch=main&style=flat-square&label=validate)](https://github.com/SoliEstre/twdd/actions/workflows/validate.yml)
-  [![Pages](https://img.shields.io/github/actions/workflow/status/SoliEstre/twdd/pages.yml?branch=main&style=flat-square&label=pages)](https://soliestre.github.io/twdd/)
+  [![Pages](https://img.shields.io/github/actions/workflow/status/SoliEstre/twdd/pages.yml?branch=main&style=flat-square&label=pages)](https://twdd.estre.so/)
 
-  [Introduction site](https://soliestre.github.io/twdd/) · [한국어](README.ko.md) · [Method](docs/method.md) · [Safety](docs/safety.md) · [AI specification](ai/twdd-spec.md)
+  [Introduction site](https://twdd.estre.so/) · [한국어](README.ko.md) · [Method](docs/method.md) · [Safety](docs/safety.md) · [AI specification](ai/twdd-spec.md)
 </div>
 
 ## The problem

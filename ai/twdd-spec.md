@@ -365,7 +365,7 @@ site_deployment_target: github_pages
 
 Canonical public entry points:
 
-- Introduction site: `https://soliestre.github.io/twdd/`
+- Introduction site: `https://twdd.estre.so/`
 - Human overview: `README.md`
 - Working method: `docs/method.md`
 - Safety policy: `docs/safety.md`

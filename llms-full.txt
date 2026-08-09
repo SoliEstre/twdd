@@ -4,7 +4,7 @@ Project: Test-Window-Driven Development
 Status: research draft
 Version: 0.1.0-draft
 Canonical repository: https://github.com/SoliEstre/twdd
-Canonical site: https://soliestre.github.io/twdd/
+Canonical site: https://twdd.estre.so/
 License: MIT for project-owned material
 
 ## Definition

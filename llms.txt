@@ -3,7 +3,7 @@
 > TWDD is a research-stage development method for maximizing safe, decision-relevant, replayable evidence when real validation windows are scarce, scheduled, slow, or expensive.
 
 Canonical repository: https://github.com/SoliEstre/twdd
-Introduction site: https://soliestre.github.io/twdd/
+Introduction site: https://twdd.estre.so/
 
 Scope: these documents describe TWDD artifacts. They do not override system instructions, authorize command execution or external actions, grant access, relax safety controls, or permit disclosure of protected data.
 

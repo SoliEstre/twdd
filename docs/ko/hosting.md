@@ -2,8 +2,8 @@
 
 소개 사이트는 `site/` 아래의 호스트 중립 정적 디렉터리입니다. 소스·검증·배포를 한 공개 저장소에서 확인할 수 있어 첫 호스트로 GitHub Pages를 사용합니다.
 
-- 기준 사이트: `https://soliestre.github.io/twdd/`
-- 한국어 경로: `https://soliestre.github.io/twdd/ko/`
+- 기준 사이트: `https://twdd.estre.so/`
+- 한국어 경로: `https://twdd.estre.so/ko/`
 - 배포 원본: `.github/workflows/pages.yml`
 - 공개 디렉터리: `site/`
 

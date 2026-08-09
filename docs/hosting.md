@@ -2,8 +2,8 @@
 
 The introduction site is a static, host-neutral directory under `site/`. GitHub Pages is the first host because it keeps source, validation, and deployment visible in one public repository.
 
-- Canonical site: `https://soliestre.github.io/twdd/`
-- Korean route: `https://soliestre.github.io/twdd/ko/`
+- Canonical site: `https://twdd.estre.so/`
+- Korean route: `https://twdd.estre.so/ko/`
 - Deployment source: `.github/workflows/pages.yml`
 - Published directory: `site/`
 
